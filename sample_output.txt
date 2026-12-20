@@ -1,0 +1,19 @@
+=============================================
+       NEXT WORD PREDICTION SYSTEM
+=============================================
+This mini project uses a simple trigram NLP model.
+Enter at least two words for each prediction.
+
+How many sentences do you want to test? 4
+
+Enter sentence 1: I am
+Predicted next word: going
+
+Enter sentence 2: I am going
+Predicted next word: to
+
+Enter sentence 3: Today I have
+Predicted next word: a
+
+Enter sentence 4: Machine learning is
+Predicted next word: interesting
