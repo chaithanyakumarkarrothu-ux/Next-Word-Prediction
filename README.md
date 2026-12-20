@@ -1,18 +1,18 @@
-Next Word Prediction
+Next Word Prediction for Multiple Sentences
 
 Project Description
 
-Next Word Prediction is a simple Natural Language Processing (NLP) mini project. It predicts the next possible word based on the input sentence given by the user.
+Next Word Prediction is a mini project based on Natural Language Processing (NLP). It predicts the next possible word based on the words entered by the user.
 
 Objective
 
-The main objective of this project is to predict the next word in a sentence using Natural Language Processing techniques.
+The main objective is to predict the next word in a sentence using NLP techniques.
 
 Technologies Used
 
 - Python
 - Natural Language Processing (NLP)
-- NLTK Library
+- Trigram Language Model
 
 Features
 
@@ -21,38 +21,33 @@ Features
 - Predicts the next possible word.
 - Displays the predicted word.
 
-Project Files
-
-- "main.py" – Main Python program.
-- "requirements.txt" – Required Python libraries.
-- "sample_output.txt" – Sample program output.
-- "README.md" – Project documentation.
-
 How to Run the Project
 
 1. Install Python.
+2. Download the project.
+3. Open the terminal.
+4. Run the program using:
 
-2. Install the required libraries using:
-   
-   "pip install -r requirements.txt"
+"python main.py"
 
-3. Run the program:
-   
-   "python main.py"
-
-4. Enter a sentence and view the predicted next word.
+5. Enter the number of sentences.
+6. Enter sentences and view the predicted words.
 
 Sample Input
 
-I am going to
+- I am
+- Today I have
+- Machine learning is
 
 Sample Output
 
-school
+- going
+- a
+- interesting
 
 Conclusion
 
-This project demonstrates a basic next-word prediction system using NLP. It helps understand text processing and word prediction techniques.
+This project demonstrates a basic next-word prediction system using Natural Language Processing. It helps understand text processing and word prediction techniques.
 
 Author
 
